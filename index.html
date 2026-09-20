@@ -7,7 +7,7 @@
 <title>Sachin Gupta | AI/ML &amp; Backend Systems</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#12161c;
@@ -94,11 +94,11 @@
   }
 
   h1{
-    font-family:'Space Grotesk',sans-serif;
+    font-family:'IBM Plex Sans',system-ui,sans-serif;
     font-size:clamp(32px,4.4vw,44px);
     line-height:1.05;
-    letter-spacing:-.02em;
-    font-weight:700;
+    letter-spacing:-.015em;
+    font-weight:600;
     margin:0 0 10px;
   }
 
@@ -153,7 +153,7 @@
   }
 
   h2{
-    font-family:'Space Grotesk',sans-serif;
+    font-family:'IBM Plex Sans',system-ui,sans-serif;
     font-size:22px;font-weight:600;letter-spacing:-.01em;
     margin:0 0 22px;
     padding-bottom:12px;
@@ -161,17 +161,27 @@
   }
 
   p{margin:0 0 13px;max-width:700px}
-  .intro p{
-    color:#282c26;
-    text-align: justify;
+  .intro p{color:#282c26}
+
+  /* justified running text (hyphenation avoids uneven gaps) */
+  .intro p,
+  .featured p,
+  .card p,
+  .timeline p,
+  .grid2 p,
+  #contact p:not(.contact-row){
+    text-align:justify;
+    text-justify:inter-word;
+    hyphens:auto;
+    -webkit-hyphens:auto;
   }
 
   .lede{
-    font-family:'Space Grotesk',sans-serif;
+    font-family:'IBM Plex Sans',system-ui,sans-serif;
     font-size:clamp(19px,2.4vw,23px);
-    line-height:1.4;
-    font-weight:600;
-    letter-spacing:-.01em;
+    line-height:1.45;
+    font-weight:500;
+    letter-spacing:-.005em;
     max-width:760px;
     margin:0 0 20px;
   }
@@ -212,7 +222,7 @@
     border:1px solid var(--line-strong);border-radius:var(--radius);
     background:#fff;padding:24px;margin-bottom:16px;
   }
-  .featured h3{margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600}
+  .featured h3{margin:0 0 8px;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:18px;font-weight:600}
   .featured p{font-size:14px;color:#3a3f37;margin:0 0 12px;max-width:none}
   .featured .diagram{
     border:1px solid var(--line);border-radius:var(--radius);
@@ -243,7 +253,7 @@
     color:var(--teal-deep);
     margin-bottom:8px;
   }
-  .card h3{margin:0 0 8px;font-family:'Space Grotesk',sans-serif;font-size:17px;font-weight:600}
+  .card h3{margin:0 0 8px;font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:17px;font-weight:600}
   .card p{font-size:14px;color:#3a3f37;margin:0 0 12px;max-width:none}
   .stack{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}
   .tag{
@@ -285,7 +295,7 @@
   }
   .grid2 strong{
     display:block;margin-bottom:6px;
-    font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:600;
+    font-family:'IBM Plex Sans',system-ui,sans-serif;font-size:15px;font-weight:600;
   }
   .grid2 p{font-size:14.5px;color:#33372f;margin:0;max-width:none}
 
